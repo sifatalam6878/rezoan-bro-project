@@ -76,7 +76,7 @@ int main() {
     cin >> costPerUnit;
 
     sortByPriority(areas, n);
-
+// rezoan vai ar project
     cout << "\nAreas Sorted by Priority:\n";
     for (int i = 0; i < n; i++) {
         cout << areas[i].name << endl;
